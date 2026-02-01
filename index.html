@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>happy birthday salma</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Star background -->
+    <div id="star-container"></div>
+
+    <!-- Main container -->
+    <div class="container">
+      <div class="left">
+        <h1 id="birthdayText">Happy Birthday!</h1>
+        <p class="sub" id="subText">
+          2/2 2:00am is such a speical time for such a special person happy
+          birthday
+        </p>
+        <p class="name-text" id="nameText"><strong>SALMA MY ASTRA</strong></p>
+        <div class="bubble-container">
+          <div class="bubble">
+            <span id="ageTimer"></span>
+          </div>
+
+          <div class="bubble">
+            <span id="metTimer"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="profile-wrapper">
+          <img src=".\t511.png" class="profile-img" alt="Profile" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button id="openBtn">Open Letter ❤️</button>
+      <button id="musicBtn"></button>
+      <button id="langBtn">Languages 🌐</button>
+    </div>
+
+    <!-- Letter popup -->
+    <div class="letter-popup" id="letterModal" style="display: none">
+      <div class="letter-content">
+        <h2 id="modalTitle">Happy Birthday Salma! 🎉</h2>
+        <p id="modalMessage">
+          CONGRATULATION YOU ARE FINALLY MATURED GURL , its a joke xd , even tho
+          we met we only met a week ago you were a really good friend my astra
+          ,thats why i had to get you a gift and because its hard to get you a
+          gift irl i made you this site and typed you this poem i hope that you
+          like them
+        </p>
+        <img class="poem" src="poem.png" />
+        <span class="close-letter" id="closeLetter">×</span>
+      </div>
+    </div>
+
+    <!-- Language popup -->
+    <div class="lang-popup" id="langPopup">
+      <div class="lang-content">
+        <h2>Choose a language</h2>
+        <button class="lang-choice" data-lang="en">English</button>
+        <button class="lang-choice" data-lang="ar">Arabic</button>
+        <span class="close-lang" id="closeLang">×</span>
+      </div>
+    </div>
+
+    <!-- Music -->
+    <audio id="music" src="happy-birthday.mp3"></audio>
+
+    <!-- JS -->
+    <script type="module" src="scripts.js"></script>
+  </body>
+</html>
